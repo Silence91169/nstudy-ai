@@ -1,0 +1,23 @@
+# Environment - never commit API keys
+backend/.env
+
+# Python
+backend/venv/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Node
+frontend/node_modules/
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Mac
+.DS_Store
+.DS_Store?
+
+# IDE
+.vscode/
+.idea/
