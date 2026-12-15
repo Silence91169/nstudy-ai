@@ -165,7 +165,7 @@ export default function App() {
 // ── Dashboard Page ────────────────────────────────────────────────────
 
 function DashboardPage({
-  me, courses, assignments, leaderboard, schedule,
+  me, leaderboard, schedule,
   totalCourses, totalAssignments, pendingAssignments, qotd,
   roast, plan, aiLoading, fetchRoast, fetchPlan
 }) {
@@ -335,7 +335,7 @@ function DashboardPage({
 
 // ── Progress Page ─────────────────────────────────────────────────────
 
-function ProgressPage({ courses, semesters }) {
+function ProgressPage({ semesters }) {
   return (
     <div className="space-y-6">
       <h2 className="text-2xl font-bold text-white">Course Progress</h2>
